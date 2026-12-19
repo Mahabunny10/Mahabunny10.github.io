@@ -12,16 +12,20 @@ from email.utils import format_datetime
 
 MAX_ITEMS = 20
 FEED_HEAD = """<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>Harsh's Market Brief</title>
 <link>https://mahabunny10.github.io/market-brief/</link>
-<description>Private morning and evening market briefings, read aloud.</description>
+<atom:link href="https://mahabunny10.github.io/market-brief/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Morning and evening market briefings, read aloud.</description>
 <language>en-ca</language>
-<itunes:author>Claude</itunes:author>
+<image><url>https://drive.usercontent.google.com/download?id=10GrHf0JeIHH3fTNGqnnfrRAbutwekdId&amp;export=download</url><title>Harsh's Market Brief</title><link>https://mahabunny10.github.io/market-brief/</link></image>
+<itunes:image href="https://drive.usercontent.google.com/download?id=10GrHf0JeIHH3fTNGqnnfrRAbutwekdId&amp;export=download"/>
+<itunes:author>Harsh Shah</itunes:author>
+<itunes:owner><itunes:name>Harsh Shah</itunes:name></itunes:owner>
+<itunes:type>episodic</itunes:type>
 <itunes:explicit>false</itunes:explicit>
 <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
-<itunes:block>Yes</itunes:block>
 """
 FEED_TAIL = "</channel>\n</rss>\n"
 
