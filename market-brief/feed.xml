@@ -14,6 +14,14 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
 <item>
+<title>Morning brief, Wednesday Dec 30</title>
+<description>Pre-market briefing for Wednesday Dec 30</description>
+<pubDate>Wed, 30 Dec 2026 12:24:36 +0000</pubDate>
+<guid isPermaLink="false">2026-12-30-am</guid>
+<enclosure url="https://drive.usercontent.google.com/download?id=1oSkDuHjaz_i3beARAmC4B-ELBINmqhi4&amp;export=download" length="1222992" type="audio/mpeg"/>
+<itunes:duration>152</itunes:duration>
+</item>
+<item>
 <title>Evening wrap, Tue Dec 29</title>
 <description>Market close recap for Tue Dec 29</description>
 <pubDate>Tue, 29 Dec 2026 23:25:01 +0000</pubDate>
@@ -164,14 +172,6 @@
 <guid isPermaLink="false">2026-12-20-pm</guid>
 <enclosure url="https://drive.usercontent.google.com/download?id=13gczC4EBjE0O5RNmE0FcpzlDqFuumjtV&amp;export=download" length="1158417" type="audio/mpeg"/>
 <itunes:duration>144</itunes:duration>
-</item>
-<item>
-<title>Morning brief, Sun Dec 20</title>
-<description>Pre-market briefing for Sun Dec 20</description>
-<pubDate>Sun, 20 Dec 2026 12:23:16 +0000</pubDate>
-<guid isPermaLink="false">2026-12-20-am</guid>
-<enclosure url="https://drive.usercontent.google.com/download?id=12mvFgLswqKn4nDxY50Febo1055q3KCGZ&amp;export=download" length="1061660" type="audio/mpeg"/>
-<itunes:duration>132</itunes:duration>
 </item>
 </channel>
 </rss>
